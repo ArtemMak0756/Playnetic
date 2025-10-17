@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playnetic</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<header>
+  <div class="header__container">
+    <div class="header__logo">
+      <h1>Playnetic</h1>
+    </div>
+
+    <div class="header__burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="header__navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero__container">
+      <h2>Get in Touch with Playnetic</h2>
+      <p>
+        We’d love to hear from you — share your thoughts, ideas, or feedback, and we’ll get back to you as soon as possible.
+      </p>
+    </div>
+  </div>
+  <section class="contact" id="contact">
+    <div class="contact__container">
+      <h2>Contact Us</h2>
+      <p>
+        Have a question or suggestion? Fill out the form below and our team will get back to you soon.
+      </p>
+
+      <form class="contact__form" id="contactForm">
+        <div class="contact__form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="contact__form-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="contact__form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="contact__btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="popup" id="popup">
+    <div class="popup__content">
+      <h3>Message Sent ✅</h3>
+      <p>Thank you for contacting Playnetic! We’ll reply shortly.</p>
+      <button id="closePopup" class="popup__close">Close</button>
+    </div>
+  </div>
+
+</main>
+<footer style="background: #F0F8FE;">
+  <div class="footer__container">
+    <div class="footer__copy">
+      <h2>
+        Playnetic
+      </h2>
+      <p>
+        © 2025 Playnetic. All rights reserved.
+      </p>
+    </div>
+    <div class="footer__nav">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookie.html">Cookie Policy</a>
+      <a href="terms.html">Terms and Conditions</a>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
